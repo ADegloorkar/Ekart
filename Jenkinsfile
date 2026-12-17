@@ -77,7 +77,7 @@ pipeline {
             steps{
                 script{
                    withCredentials([string(credentialsId: 'dockerhub-pwd', variable: 'dockerhubpwd')]) {
-                   sh 'docker login -u youngminds73 -p ${dockerhubpwd}'}
+                   sh 'docker login -u abhi5900 -p ${dockerhubpwd}'}
                    sh 'docker push ADegloorkar/ekart:latest'
                 }
             }
